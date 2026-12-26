@@ -1,1 +1,1 @@
-# Treinando-seu-Primeiro-Modelo-de-Machine-Learning-para-prever-Vendas
+# Treinando-meu-Primeiro-Modelo-de-Machine-Learning-para-prever-Vendas
